@@ -19,7 +19,7 @@ consider dropping a star if you found this guide helpful~~
 Let's get into it
 
 ## Clone the repo
-https://github.com/Alexorzi/Frigate-Finetune
+$` git clone https://github.com/Alexorzi/Frigate-Finetune`
 
 ## Create the python env
 $`python -m venv .venv`
