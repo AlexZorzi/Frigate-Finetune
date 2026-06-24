@@ -216,3 +216,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# training stuff
+label-studio/
+frgate_events/
+dataset.zip
+dataset/
+test.jpg
+test.png
+runs
+yolo*.pt
