@@ -175,7 +175,7 @@ yolo detect predict \
   imgsz=320
 ```
 you will find the result in `runs/detect/predict/test.jpg`
-![test](docs/img/test.jpg)
+![test](docs/img/result.jpg)
 
 ## Export model
 
